@@ -13,3 +13,5 @@ Existen tres tipos de modelo cliente-servidor: dos capas, tres capas y n capas. 
 
 ### Funcionamiento ping
 
+El comando ping es "Packet Internet Grover" que significa buscador de paquetes en redes lo cual nos indica que es un sistema que envía un paquete de datos y proporciona información acerca de la calidad de su transmisión. El protocolo que utiliza este comando es el ICMP (Internet Control Message) al enviar un paquete a una maquina determinada y calcular el tiempo de envío y respuesta para registrar el retraso que se conoce como latencia. El uso de este comando sirve para verificar conectividad IP entre equipos enviando un paquete ICMP y recibir una respuesta que permita observar la actividad del paquete, si existe perdida del mismo o el tiempo que se tarda en recibirlo.
+

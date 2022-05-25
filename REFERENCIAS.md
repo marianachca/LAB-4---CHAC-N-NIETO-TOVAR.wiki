@@ -1,0 +1,1 @@
+A. Schiaffarino. "Modelo cliente servidor". Infranetworking. https://blog.infranetworking.com/modelo-cliente-servidor/ (accedido el 25 de mayo de 2022).

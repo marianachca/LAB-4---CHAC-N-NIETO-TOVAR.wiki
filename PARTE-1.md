@@ -16,6 +16,10 @@ Existen tres tipos de modelo cliente-servidor: dos capas, tres capas y n capas. 
 El comando ping es "Packet Internet Grover" que significa buscador de paquetes en redes lo cual nos indica que es un sistema que envía un paquete de datos y proporciona información acerca de la calidad de su transmisión. El protocolo que utiliza este comando es el ICMP (Internet Control Message) al enviar un paquete a una maquina determinada y calcular el tiempo de envío y respuesta para registrar el retraso que se conoce como latencia. El uso de este comando sirve para verificar conectividad IP entre equipos enviando un paquete ICMP y recibir una respuesta que permita observar la actividad del paquete, si existe perdida del mismo o el tiempo que se tarda en recibirlo.
 
 
-###Socket TCP y UDP
+### Socket TCP y UDP
 
 Cuando dos o más hosts necesitan establecer un intercambio de información a través de una red en el modelo cliente-servidor se necesita un socket, que se refiere al punto final entre   un flujo de datos transferidos entre procesos por medio de una red. Para realizar este procedimiento de manera fiable y organizada los sockets deben cumplir con ciertos paramentros, entre esos: dirección IP de origen, dirección IP de destino, puerto de origen, puerto de destino y los protocolos TCP o UDP. El protocolo TCP se ubica en la capa de trasporte y realiza la transmisión de datos sin errores, ordenados en su forma original y garantiza que el paquete sea enviado nuevamente en caso de no ser recibido. El protocolo UDP envía los datos se forma mas eficiente sin embargo los envía directamente y no garantiza el error ni el orden en el que lleguen los datos a su destino. 
+
+### ¿Cómo comunicar dos maquinas virtuales?
+
+
